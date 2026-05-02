@@ -1,0 +1,8 @@
+envjarvis/
+__pycache__/
+*.pyc
+*.db
+.idea/
+.vscode/
+contact.csv
+Jarvis/engine/cookie.json
