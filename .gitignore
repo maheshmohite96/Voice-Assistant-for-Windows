@@ -1,7 +1,19 @@
 # hya madhe aapn othe file che path dile aahet
 
-/envjarvis
+# Virtual environment
+envjarvis/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Sensitive / unnecessary files
 contact.csv
-jarvis.db
-/engine/__pycache__
-/engine/cookie.json
+Jarvis/engine/cookie.json
